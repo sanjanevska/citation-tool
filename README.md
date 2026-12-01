@@ -2,7 +2,7 @@
 
 A [Streamlit](https://streamlit.io) research tool for investigating **why a paper is cited**. Give it a DOI and it shows the sentences in which other papers cite it, sorts them into categories, and visualises the result. It can also compare the reference lists of several articles to find the sources they share.
 
-> **Built with AI assistance.** I built this to practise designing and directing a small tool with an AI coding assistant. See [How it was built](#how-it-was-built).
+> **Built with AI assistance.** I built this to practise designing and directing a small tool with an AI coding assistant, as part of the coding with AI summer camp organized by Pink Programming. See [How it was built](#how-it-was-built).
 
 ## Features
 
