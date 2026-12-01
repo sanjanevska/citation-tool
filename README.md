@@ -55,4 +55,4 @@ Citation contexts come from the data source and are single sentences, not a full
 
 ## How it was built
 
-Built with AI assistance. _Add 2-3 sentences here in your own words: which AI tool you used, what you specified and decided yourself, and how you checked the result (for example by reading and testing the code, or by choosing a rule-based classifier so the output can be explained)._
+I used Codex to write the code. The idea, features and design decisions were mine. I read through the code, ran the 10 included tests and tried the app with real DOIs to check the results.
