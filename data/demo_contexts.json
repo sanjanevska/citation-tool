@@ -1,0 +1,17 @@
+[
+  {
+    "citing_paper_title": "Quantum-Inspired Phase Bicoherence Spectroscopy",
+    "year": 2026,
+    "context": "Quantum sensing protocols have demonstrated exquisite sensitivity to classically inaccessible quantities, from magnetic fields [31] and gravitational waves [32] to nanoscale temperature and magnetic resonance in living cells [33, 34]."
+  },
+  {
+    "citing_paper_title": "Overview of solutions in quantum information technologies, part 2",
+    "year": 2026,
+    "context": "A particularly important application of this technology is the measurement of temperature inside living cells without damaging them [1]."
+  },
+  {
+    "citing_paper_title": "A Kalman Filter Based Approach to NV Diamond Data Fusion For Improved Temperature Sensing",
+    "year": 2026,
+    "context": "More recently its sensitivity to temperature has led to efforts to develop NV center’s temperature sensors for sensing in embedded systems [17, 18] and biomicroscopy applications [19]."
+  }
+]
